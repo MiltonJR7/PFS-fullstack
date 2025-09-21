@@ -1,0 +1,59 @@
+
+<script src="/js/Pedido/realizaPedido.js"></script>
+<link rel="stylesheet" href="/css/style.css">
+<div>
+    <h1>Realizar pedidos</h1>
+    
+    <div>
+        <label for="nome">Nome:</label>
+        <input type="text" placeholder="Digite o nome do pedido" name="nomeTxt" id="nome">
+    </div>
+
+    <div>
+        <label for="endereco">Endereço:</label>
+        <input type="text" placeholder="Digite o endereco do pedido" name="enderecoTxt" id="endereco">
+    </div>
+
+    <div>
+        <label for="selPao">Tipos de Pães:</label>
+        <select name="selPao" id="selPao">
+            <option value="0">-- SELECIONE --</option>
+            <% for(let i = 0; i < listaPao.length; i++) { %>
+                <option value="<%= listaPao[i].paoID %>"><%= listaPao[i].paoDesc %></option>
+            <% } %>
+        </select>
+    </div>
+
+    <div>
+        <label for="selQue">Tipos de Queijos:</label>
+        <select name="selQue" id="selQue">
+            <option value="0">-- SELECIONE --</option>
+            <% for(let i = 0; i < listaQue.length; i++) { %>
+                <option value="<%= listaQue[i].queID %>"><%= listaQue[i].queDesc %></option>
+            <% } %>
+        </select>
+    </div>
+
+    <div>
+        <label for="selHam">Tipos de Hamburgueres:</label>
+        <select name="selHam" id="selHam">
+            <option value="0">-- SELECIONE --</option>
+            <% for(let i = 0; i < listaHam.length; i++) { %>
+                <option value="<%= listaHam[i].hamID %>"><%= listaHam[i].hamDesc %></option>
+            <% } %>
+        </select>
+    </div>
+
+    <div>
+        <label for="selAco">Tipos de Acompanhamentos:</label>
+        <select name="selAco" id="selAco">
+            <option value="0">-- SELECIONE --</option>
+            <% for(let i = 0; i < listaAco.length; i++) { %>
+                <option value="<%= listaAco[i].acoID %>"><%= listaAco[i].acoDesc %></option>
+            <% } %>
+        </select>
+    </div>
+
+    <button id="btnGravar">Realizar pedido</button>
+    <a href="/pedido" class="btn-voltar">Voltar</a>  
+</div>

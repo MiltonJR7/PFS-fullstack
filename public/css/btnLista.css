@@ -1,0 +1,18 @@
+
+.btn-voltar {
+  display: block;          /* faz ocupar largura do container */
+  text-align: center;
+  background: #f3f3f3;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+  margin-bottom: 15px;
+}
+
+.btn-voltar:hover {
+  background: #e0e0e0;
+}
